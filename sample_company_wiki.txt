@@ -1,0 +1,18 @@
+Maya Patel is a Senior Engineer in Platform Engineering.
+Maya Patel is located in London.
+Maya Patel worked on Project Atlas.
+Maya Patel uses Kubernetes.
+
+Ethan Brooks is an Engineer in Platform Engineering.
+Ethan Brooks is located in London.
+Ethan Brooks worked on Project Atlas.
+Ethan Brooks uses Python.
+
+Sofia Chen is a Data Scientist in Data Intelligence.
+Sofia Chen is located in London.
+Sofia Chen worked on Project Insight.
+Sofia Chen uses SQL.
+
+Project Atlas is owned by Platform Engineering.
+Project Insight is owned by Data Intelligence.
+
